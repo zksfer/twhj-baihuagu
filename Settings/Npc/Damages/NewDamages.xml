@@ -1,0 +1,23 @@
+﻿<DamageDefs><List>
+	<Damage Name="Damage_QinYin">
+		<DisplayName>神魂受损</DisplayName>
+		<Lable>Soul</Lable>
+		<TreatConstant>0</TreatConstant>
+		<ValueMin>0</ValueMin>
+		<ValueMax>0.5</ValueMax>
+		<Pain>0.5</Pain>
+		<Trend>0.1</Trend>
+		<Previous></Previous>
+		<Next>Damage_QinYin2</Next>
+	</Damage>
+	<Damage Name="Damage_QinYin2">
+		<DisplayName>神魂湮灭</DisplayName>
+		<TreatConstant>0</TreatConstant>
+		<ValueMin>0.8</ValueMin>
+		<ValueMax>1</ValueMax>
+		<Pain>0.9</Pain>
+		<Trend>0.2</Trend>
+		<Previous></Previous>
+		<Next></Next>
+	</Damage>
+</List></DamageDefs>

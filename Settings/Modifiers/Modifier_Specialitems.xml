@@ -1,0 +1,13 @@
+﻿<ModifierDefs><List>  
+	<Modifier Name="Modifier_QiSiHuiSheng" Type="Normal">
+		<DisplayName>起死回生</DisplayName>
+		<Desc></Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>1</Duration>
+		<Display>0</Display>
+		<LuaClassName>Modifier_QiSiHuiSheng</LuaClassName>
+		<Damages>
+			<li Part="TheWholeBody" Damage="SevereInjury" Value="0.6"/>
+		</Damages>
+	</Modifier>
+</List></ModifierDefs>

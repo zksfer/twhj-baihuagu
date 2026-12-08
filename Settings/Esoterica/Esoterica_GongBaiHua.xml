@@ -1,0 +1,249 @@
+﻿<Esotericas><List>
+
+	<Esoterica Name="GongBaiHua_Esoterica_1">
+		<DisplayName>三十六手易针法</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>6</Difficulty>
+		<Desc>百花谷基础的行针法门，习之可以锻炼神念。三十六式变化神奇，倘若用于御剑之上则可提高飞剑的灵活性。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>Shui</Element>
+		<Type>Fabao</Type>
+		<EffectDesc>[size=10][color=#D06508]提高神识1成\n提高飞剑灵活性\n减小法宝攻击间隔[/color][/size]</EffectDesc>
+		<Modifier>GongBaiHua_Esoterica_1</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongBaiHua_Esoterica_2">
+		<DisplayName>乱针错穴</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc>当行针之法如臂使指，神念亦然壮大，可以行针之术攻敌之要穴，习得此法能增强御剑之威力以及灵活性。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>Shui</Element>
+		<Type>Fabao</Type>
+		<EffectDesc>[size=10][color=#D06508]提高神识两成\n小幅从根本上提高飞剑威力\n提高飞剑灵活性\n减小法宝攻击间隔[/color][/size]</EffectDesc>
+		<Modifier>GongBaiHua_Esoterica_2</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongBaiHua_Esoterica_3">
+		<DisplayName>净衣辟邪</DisplayName>
+		<Icon>res/Sprs/ui/icon_huti</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>6</Difficulty>
+		<Desc>着净衣以避邪祟，提高护体技能上限。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>Shui</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]提高护体技能上限3级[/color][/size]</EffectDesc>
+		<Modifier>GongBaiHua_Esoterica_3</Modifier>	
+	</Esoterica>
+
+	<Esoterica Name="GongBaiHua_LvUpEsoterica_3">
+		<DisplayName>完璧不破法</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_huti</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>9</Difficulty>
+		<Desc>身如完璧，万法不破。大幅提高护体技能上限。</Desc>
+		<GLevel>God</GLevel>
+		<Element>Shui</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]提高护体技能上限7级[/color][/size]</EffectDesc>
+		<Modifier>GongBaiHua_LvUpEsoterica_3</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongBaiHua_Esoterica_4">
+		<DisplayName>血海凝冰术</DisplayName>
+		<Icon>res/Sprs/ui/icon_huti</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>9</Difficulty>
+		<Desc>身化血海凝冰庇护一方，大幅提高护盾强度。</Desc>
+		<GLevel>God</GLevel>
+		<Element>Shui</Element>
+		<Type>Barrier</Type>
+		<EffectDesc>[size=10][color=#D06508]提升灵气护盾效果\n习得秘术：血海凝冰术[/color][/size]</EffectDesc>
+		<Modifier>GongBaiHua_Esoterica_4</Modifier>	
+		<Skills>
+			<li>SheildSkill_GongBaiHua_1</li>
+		</Skills>
+	</Esoterica>
+	
+	<Esoterica Name="GongBaiHua_Esoterica_5">
+		<DisplayName>百草雀啄炙</DisplayName>
+		<Icon>res/Sprs/ui/icon_liandan</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>12</Difficulty>
+		<Desc>百花谷以医术闻名天下，其弟子修百草雀啄炙之法可以饮气辟谷延年益寿，并大幅提高炼丹能力。此法医术不精者不可学习。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>Shui</Element>
+		<Type>Dan</Type>
+		<EffectDesc>[size=10][color=#D06508]提高饮气效率\n少量提高寿命\n大幅提高炼丹能力[/color][/size]</EffectDesc>
+		<Modifier>GongBaiHua_Esoterica_5</Modifier>	
+	</Esoterica>
+
+	<Esoterica Name="GongBaiHua_Esoterica_6">
+		<DisplayName>阴阳脉逆转</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc>以阴阳脉互补之法修行的百花谷不传秘术，修习此法可改善根基，提高灵气修炼速度与灵气恢复速度。此法气感不足难以修习。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Shui</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]大量提高修炼速度\n大量提升灵气恢复速度[/color][/size]</EffectDesc>
+		<Modifier>GongBaiHua_Esoterica_6</Modifier>	
+	</Esoterica>
+
+	<Esoterica Name="GongBaiHua_Esoterica_7">
+		<DisplayName>生死八门</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>12</Difficulty>
+		<Desc>洞彻生死，开生死八门激活肉身潜力。修习此术可使心情与心境大幅提高，并减小情绪波动，获得内门伤害自愈能力。</Desc>
+		<GLevel>God</GLevel>
+		<Element>Shui</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高心境\n大幅提高基础情绪\n大幅提高心态\n获得一定的内门伤害自愈能力[/color][/size]</EffectDesc>
+		<Modifier>GongBaiHua_Esoterica_7</Modifier>	
+	</Esoterica>
+
+	<Esoterica Name="GongBaiHua_Esoterica_8">
+		<DisplayName>铜人腧穴图经</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>3</Difficulty>
+		<Desc>观铜人腧穴之图经，扩自身之气海。从根本上提高灵气最大值。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>Shui</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]提高悟性1成\n从根本上提高灵气最大值\n提高饮气效率[/color][/size]</EffectDesc>
+		<Modifier>GongBaiHua_Esoterica_8</Modifier>	
+	</Esoterica>
+
+	<Esoterica Name="GongBaiHua_LvUpEsoterica_8">
+		<DisplayName>铜人腧穴图经</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>6</Difficulty>
+		<Desc>观铜人腧穴之图经，开自身之穴道。提高潜力。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>Shui</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]提高潜力\n提高鼎炉之限[/color][/size]</EffectDesc>
+		<Modifier>GongBaiHua_LvUpEsoterica_8</Modifier>	
+	</Esoterica>
+
+	<Esoterica Name="GongBaiHua_Esoterica_9">
+		<DisplayName>九针十二原</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>4</Difficulty>
+		<Desc>选自《灵枢》的行针经脉理论，可以从根本上扩充气海，提升灵气最大值。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>Shui</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]从根本上提高灵气最大值[/color][/size]</EffectDesc>
+		<Modifier>GongBaiHua_Esoterica_9</Modifier>	
+	</Esoterica>
+
+	<Esoterica Name="GongBaiHua_LvUpEsoterica_9">
+		<DisplayName>九针十二原</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>6</Difficulty>
+		<Desc>选自《灵枢》的行针经脉理论，可以从根本上扩充气海，提升灵气最大值。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>Shui</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]从根本上提高灵气最大值[/color][/size]</EffectDesc>
+		<Modifier>GongBaiHua_LvUpEsoterica_9</Modifier>	
+	</Esoterica>
+
+	<Esoterica Name="GongBaiHua_Esoterica_10">
+		<DisplayName>金针伐脉功</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>9</Difficulty>
+		<Desc>以金针通自身之经脉颐养根骨，以加速灵气流动汇集。此法甚是凶险，神识不足不可修行。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Shui</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]提高根骨2成\n提高灵气最大值\n降低法术冷却时间[/color][/size]</EffectDesc>
+		<Modifier>GongBaiHua_Esoterica_10</Modifier>	
+	</Esoterica>
+
+	<Esoterica Name="GongBaiHua_LvUpEsoterica_10">
+		<DisplayName>金针伐脉功</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>12</Difficulty>
+		<Desc>以金针通自身之经脉，以加速灵气流动汇集，以灵养身可颐天年。</Desc>
+		<GLevel>God</GLevel>
+		<Element>Shui</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]提高灵气最大值\n降低法术冷却时间\n增加寿命600年[/color][/size]</EffectDesc>
+		<Modifier>GongBaiHua_LvUpEsoterica_10</Modifier>	
+	</Esoterica>
+
+	<Esoterica Name="GongBaiHua_Esoterica_11">
+		<DisplayName>甲乙全篇</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>12</Difficulty>
+		<Desc>修习甲乙全篇，全面提高自身能力。研读此篇需要相当之悟性。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Shui</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]全面提高自身能力[/color][/size]</EffectDesc>
+		<Modifier>GongBaiHua_Esoterica_11</Modifier>	
+	</Esoterica>
+
+	<Esoterica Name="GongBaiHua_Esoterica_12">
+		<DisplayName>内经灵枢篇</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>12</Difficulty>
+		<Desc>修习内经灵枢篇，以汇聚灵气的方法大幅增加攻伐的能力。研读此篇需要相当之悟性。</Desc>
+		<GLevel>God</GLevel>
+		<Element>Shui</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高法术威力\n大幅提升法术消耗\n大幅提高御器威力[/color][/size]</EffectDesc>
+		<Modifier>GongBaiHua_Esoterica_12</Modifier>	
+	</Esoterica>
+
+	<Esoterica Name="GongBaiHua_Esoterica_13">
+		<DisplayName>十二经大挪移</DisplayName>
+		<Icon>res/Sprs/ui/icon_zhandoufashu</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>12</Difficulty>
+		<Desc>通过对人体经脉的了解，利用神通强行挪移敌人的经脉，使他们受到大量伤害。此法需要消耗大量灵气，灵气不足者不可学习。</Desc>
+		<GLevel>God</GLevel>
+		<Element>Shui</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提升法术伤害\n大幅提升法术消耗\n习得秘术：十二经大挪移[/color][/size]</EffectDesc>
+		<Modifier>GongBaiHua_Esoterica_13</Modifier>
+		<Skills>
+			<li>DamageSkill_GongBaiHua_1</li>
+		</Skills>	
+	</Esoterica>
+
+	<Esoterica Name="GongBaiHua_LvUpEsoterica_5">
+		<DisplayName>起死回生</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_liandan</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>24</Difficulty>
+		<Desc>百花谷只有谷主掌握着的隐秘传承，可以逆转生死，令已死之人复活。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>Dan</Type>
+		<EffectDesc>[size=10][color=#D06508]习得秘方：起死回生[/color][/size]</EffectDesc>
+		<Dans>
+			<li>Dan_QiSiHuiSheng</li>
+		</Dans>
+	</Esoterica>
+</List></Esotericas>

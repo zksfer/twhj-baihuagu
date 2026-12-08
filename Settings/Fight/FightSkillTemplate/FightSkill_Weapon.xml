@@ -1,0 +1,20 @@
+﻿<FightSkills><List>
+	<Skill Name="Qin_Attack">
+		<NormalAtk>0</NormalAtk>
+		<ShowInUI>0</ShowInUI>
+		<Kind>Damage</Kind>
+		<SingTime>3</SingTime>
+		<SingAni>guzheng1</SingAni>
+		<CD>3</CD>
+		<LingCost>100</LingCost>
+		<Value>100</Value>
+		<Shape>Single</Shape>
+		<Radius>0</Radius>
+		<SelectType>AllNpc</SelectType>
+		<TargetCamp>Enemy</TargetCamp>
+		<HitEffect>33</HitEffect>
+		<Effect>
+			<li>Damage_QinYin</li>
+		</Effect>
+	</Skill>	
+</List></FightSkills>

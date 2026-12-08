@@ -1,0 +1,21 @@
+{
+  "Name": "TWHJ",
+  "DisplayName": "太吾绘卷-百花谷功法",
+  "GameVersion": 1.20,
+  "Version": 1.1,
+  "Desc": "[简介]\r\n来自异世界太吾绘卷百花谷的功法，弥补一下无上功法里水属性功法数量的不足。在异界裂缝开启后前往历练有可以获得异界功法奇匣，开启有概率获得。\n\n\n特别鸣谢：巨弩级灵压大佬",
+  "Author": "朕略萌",
+  "Dependencies": null,
+  "UIPackage": null,
+  "ID": "2199817102947273666",
+  "Flag": 2588357,
+  "Tags": [
+    "Gong",
+    "Content",
+    "ExcludeRealmsHeaven"
+  ],
+  "IncreasedDesc": "",
+  "IsInsideCreat": false,
+  "Previews": [],
+  "ParentModInfo": null
+}

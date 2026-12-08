@@ -1,0 +1,529 @@
+﻿<SkillTree><List>
+	
+	<Node Name="GongBaiHua_a0" Gong="Gong_BaiHua_Shui">
+		<Esoterica>Magic_Healing_Damage_1</Esoterica>
+		<DisplayName>化伤术</DisplayName>
+		<Level>Qi</Level>
+		<Index>0</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="GongBaiHua_a1" Gong="Gong_BaiHua_Shui">
+		<Esoterica>Magic_PlantGrowUp_1</Esoterica>
+		<DisplayName>御木诀</DisplayName>
+		<Level>Qi</Level>
+		<Index>1</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="GongBaiHua_b0" Gong="Gong_BaiHua_Shui">
+		<Esoterica>Magic_PrayForRain_1</Esoterica>
+		<DisplayName>求雨术</DisplayName>
+		<Level>Dan1</Level>
+		<Index>0</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="GongBaiHua_b1" Gong="Gong_BaiHua_Shui">
+		<Esoterica>Magic_PrayForSun_1</Esoterica>
+		<DisplayName>驱云诀</DisplayName>
+		<Level>Dan1</Level>
+		<Index>1</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	<Node Name="GongBaiHua_c0" Gong="Gong_BaiHua_Shui">
+		<Esoterica>Magic_ClosedDoor_1</Esoterica>
+		<DisplayName>入定之术</DisplayName>
+		<Level>Dan2</Level>
+		<Index>0</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="GongBaiHua_c1" Gong="Gong_BaiHua_Shui">
+		<Esoterica>Magic_BuildBody_1</Esoterica>
+		<DisplayName>再造术</DisplayName>
+		<Level>Dan2</Level>
+		<Index>1</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="GongBaiHua_a4" Gong="Gong_BaiHua_Shui">
+		<Esoterica>GongBaiHua_Esoterica_1</Esoterica>
+		<DisplayName>三十六手易针法</DisplayName>
+		<Level>Qi</Level>
+		<Index>4</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+
+	<Node Name="GongBaiHua_b4" Gong="Gong_BaiHua_Shui">
+		<Esoterica>GongBaiHua_Esoterica_2</Esoterica>
+		<DisplayName>乱针错穴</DisplayName>
+		<Level>Dan1</Level>
+		<Index>4</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+			<li>GongBaiHua_a4</li>
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="GongBaiHua_b6" Gong="Gong_BaiHua_Shui">
+		<Esoterica>GongBaiHua_Esoterica_3</Esoterica>
+		<DisplayName>净衣辟邪</DisplayName>
+		<Level>Dan1</Level>
+		<Index>6</Index>
+		<Line>0,0,0,0,1,0,1,0</Line>
+		<Layers>
+			<li>GongBaiHua_b6_1</li>
+		</Layers>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="GongBaiHua_b6_1" Gong="Gong_BaiHua_Shui">
+		<Esoterica>GongBaiHua_LvUpEsoterica_3</Esoterica>
+		<DisplayName>完璧不破法</DisplayName>
+		<Level>None</Level>
+	</Node>
+
+	<Node Name="GongBaiHua_c6" Gong="Gong_BaiHua_Shui">
+		<Level>Dan2</Level>
+		<Index>6</Index>
+		<Line>1,0,1,0,1,0,2,0</Line>	
+	</Node>
+
+	<Node Name="GongBaiHua_d6" Gong="Gong_BaiHua_Shui">
+		<Esoterica>GongBaiHua_Esoterica_4</Esoterica>
+		<DisplayName>血海凝冰术</DisplayName>
+		<Level>God</Level>
+		<Index>6</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+			<li>GongBaiHua_b6_1</li>
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="GongBaiHua_b5" Gong="Gong_BaiHua_Shui">
+		<Esoterica>GongBaiHua_Esoterica_5</Esoterica>
+		<DisplayName>百草雀啄炙</DisplayName>
+		<Level>Dan1</Level>
+		<Index>5</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<Layers>
+			<li>GongBaiHua_b5_1</li>
+		</Layers>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<li Name="Medicine" Level="20"/>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="GongBaiHua_b5_1" Gong="Gong_BaiHua_Shui">
+		<Esoterica>GongBaiHua_LvUpEsoterica_5</Esoterica>
+		<DisplayName>起死回生</DisplayName>
+		<Level>None</Level>
+	</Node>
+
+	<Node Name="GongBaiHua_b8" Gong="Gong_BaiHua_Shui">
+		<Level>Dan1</Level>
+		<Index>8</Index>
+		<Line>0,0,0,0,0,1,2,0</Line>	
+	</Node>
+
+	<Node Name="GongBaiHua_c8" Gong="Gong_BaiHua_Shui">
+		<Esoterica>GongBaiHua_Esoterica_6</Esoterica>
+		<DisplayName>阴阳脉逆转</DisplayName>
+		<Level>Dan2</Level>
+		<Index>8</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>GongBaiHua_b9</li>
+		</PreUnit>
+		<MutexUnit>
+			<li>GongBaiHua_c9</li>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<li Name="Qi" Level="16"/>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="GongBaiHua_d8" Gong="Gong_BaiHua_Shui">
+		<Esoterica>GongBaiHua_Esoterica_7</Esoterica>
+		<DisplayName>生死八门</DisplayName>
+		<Level>God</Level>
+		<Index>8</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+			<li>GongBaiHua_c8</li>
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="GongBaiHua_a9" Gong="Gong_BaiHua_Shui">
+		<Esoterica>GongBaiHua_Esoterica_8</Esoterica>
+		<DisplayName>铜人腧穴图经</DisplayName>
+		<Level>Qi</Level>
+		<Index>9</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<Layers>
+			<li>GongBaiHua_a9_1</li>
+		</Layers>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="GongBaiHua_a9_1" Gong="Gong_BaiHua_Shui">
+		<Esoterica>GongBaiHua_LvUpEsoterica_8</Esoterica>
+		<DisplayName>铜人腧穴图经</DisplayName>
+		<Level>None</Level>
+	</Node>
+
+	<Node Name="GongBaiHua_b9" Gong="Gong_BaiHua_Shui">
+		<Esoterica>GongBaiHua_Esoterica_9</Esoterica>
+		<DisplayName>九针十二原</DisplayName>
+		<Level>Dan1</Level>
+		<Index>9</Index>
+		<Line>0,0,0,0,1,0,2,1</Line>
+		<Layers>
+			<li>GongBaiHua_b9_1</li>
+		</Layers>
+		<PreUnit>
+			<li>GongBaiHua_a9</li>
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="GongBaiHua_b9_1" Gong="Gong_BaiHua_Shui">
+		<Esoterica>GongBaiHua_LvUpEsoterica_9</Esoterica>
+		<DisplayName>九针十二原</DisplayName>
+		<Level>None</Level>
+	</Node>
+
+	<Node Name="GongBaiHua_c9" Gong="Gong_BaiHua_Shui">
+		<Esoterica>GongBaiHua_Esoterica_10</Esoterica>
+		<DisplayName>金针伐脉功</DisplayName>
+		<Level>Dan2</Level>
+		<Index>9</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<Layers>
+			<li>GongBaiHua_c9_1</li>
+		</Layers>
+		<PreUnit>
+			<li>GongBaiHua_b9</li>
+		</PreUnit>
+		<MutexUnit>
+			<li>GongBaiHua_c8</li>
+		</MutexUnit>
+		<FiveBase>8,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="GongBaiHua_c9_1" Gong="Gong_BaiHua_Shui">
+		<Esoterica>GongBaiHua_LvUpEsoterica_10</Esoterica>
+		<DisplayName>金针伐脉功</DisplayName>
+		<Level>None</Level>
+	</Node>
+
+	<Node Name="GongBaiHua_c11" Gong="Gong_BaiHua_Shui">
+		<Esoterica>GongBaiHua_Esoterica_11</Esoterica>
+		<DisplayName>甲乙全篇</DisplayName>
+		<Level>Dan2</Level>
+		<Index>11</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,8,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+
+	<Node Name="GongBaiHua_d11" Gong="Gong_BaiHua_Shui">
+		<Esoterica>GongBaiHua_Esoterica_12</Esoterica>
+		<DisplayName>内经灵枢篇</DisplayName>
+		<Level>God</Level>
+		<Index>11</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<Layers>
+			<li>GongBaiHua_d11_1</li>
+		</Layers>
+		<PreUnit>
+			<li>GongBaiHua_c11</li>
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,8,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="GongBaiHua_d11_1" Gong="Gong_BaiHua_Shui">
+		<Esoterica>Esoterica_TaiWuMiBao_1</Esoterica>
+		<DisplayName>秘宝：九曲神匣</DisplayName>
+		<Level>None</Level>
+		<Skills>
+			<li Name="Art" Level="20"/>
+			<li Name="Manual" Level="20"/>
+		</Skills>
+	</Node>
+
+	<Node Name="GongBaiHua_d3" Gong="Gong_BaiHua_Shui">
+		<Esoterica>GongBaiHua_Esoterica_13</Esoterica>
+		<DisplayName>十二经大挪移</DisplayName>
+		<Level>God</Level>
+		<Index>3</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<Layers>
+			<li>GongBaiHua_d3_1</li>
+		</Layers>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>1000000</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="GongBaiHua_d3_1" Gong="Gong_BaiHua_Shui">
+		<Esoterica>Esoterica_TaiWuMiBao_2</Esoterica>
+		<DisplayName>秘宝：伏羲琴</DisplayName>
+		<Level>None</Level>
+		<Skills>
+			<li Name="Art" Level="20"/>
+			<li Name="Manual" Level="20"/>
+		</Skills>
+	</Node>
+
+	<Node Name="GongBaiHua_e4" Gong="Gong_BaiHua_Shui">
+		<Esoterica>God2_Dan</Esoterica>
+		<DisplayName>天道神丹</DisplayName>
+		<Level>God2</Level>
+		<Index>4</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<li Name="Medicine" Level="20"/>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	<Node Name="GongBaiHua_e8" Gong="Gong_BaiHua_Shui">
+		<Esoterica>God2_Fabao</Esoterica>
+		<DisplayName>天道神器</DisplayName>
+		<Level>God2</Level>
+		<Index>8</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<li Name="Manual" Level="20"/>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+</List></SkillTree> 

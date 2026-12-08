@@ -1,0 +1,94 @@
+﻿<Stories><List>
+	<Story Name="Secrets_TaiWu"  Parent="BaseFillingStory">
+		<DisplayName>异界见闻</DisplayName>
+		<Desc>经过最初的惊讶后，[NAME]发现自己只是元神离体出游，虽然由于两界相隔，几乎不能动用法力，但随时可以返回肉身。[NAME]便放下心来，决定查看一下这个奇异的世界。</Desc>
+		<Selections>
+			<li>
+				<Display>大有所获</Display> 
+				<OKResult>me:AddMsg(XT("数日游历之间，[NAME]发现此地别有数个修行大派，其修炼法门甚是奥妙。然而正当[NAME]兴致勃勃的准备继续查探时，却突然察觉异界裂缝似乎开始波动，[NAME]只得驱动元神，返回了肉身。"));me:AddMsg(XT("[NAME]在异界门派观摩了几日，虽对其修炼法门始终不得要领却也大有所悟。然而裂缝关闭在即不得不走，[NAME]不得以在临走之时截取了部分异界气息，带回了门派。至于到底能得到什么只能看造化了。"));me:AddTreeExp(3000);me:DropAwardItem("Item_SpecialBox",1);story:FinishSecret()</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+	<Story Name="Story_YiJieLieFeng"  Parent="BaseFillingStory">
+		<DisplayName>异界裂缝</DisplayName>
+		<Desc>传说这片破碎的空间诞生于上古第二次仙魔大战，而后消失无踪，谁料时隔多年，竟然再度现世。不过此地异常凶险，如无特殊机缘，就算大罗金仙也会失陷其中。</Desc>
+		<Kind>Story_YiJieLieFeng</Kind>
+		<Selections>
+			<li>
+				<Display>充满喜庆气息的裂缝</Display>
+				<OKResult><![CDATA[	
+				local nY = world:GetNow().Year
+				local nM = world:GetNow().Month
+				local nD = world:GetNow().Day
+				local tM = {
+				[2019] = {1,2},
+				[2020] = {1,2},
+				[2021] = {1,2},
+				[2022] = {1,2},
+				[2023] = {1,2},
+				[2024] = {1,2},
+				[2025] = {1,2},
+				[2026] = {2,3},
+				[2027] = {1,2},
+				[2028] = {1,2},
+				[2029] = {1,2},
+				[2030] = {1,2}
+				}
+				local tD = {
+				[2019] = {20,30},
+				[2020] = {10,9},
+				[2021] = {28,27},
+				[2022] = {17,16},
+				[2023] = {7,6},
+				[2024] = {26,25},
+				[2025] = {14,13},
+				[2026] = {2,4},
+				[2027] = {22,21},
+				[2028] = {11,10},
+				[2029] = {29,28},
+				[2030] = {19,18}
+				}
+				if (nM == tM[nY][1] and nD >= tD[nY][1]) or (nM == tM[nY][2] and nD <= tD[nY][2]) or (nY >= 2031) then
+					if world:GetWorldFlag(39) == 0 then
+						me:AddMsg(XT("[NAME]尝试用神念靠近裂缝，裂缝中突然传来一阵可怕的吸力，将[NAME]的意识卷入其中。在经过一个光怪陆离的通道后，[NAME]来到一个陌生的世界。"));me:TriggerStory("Secrets_YiJieKaiQi11");
+					else
+						me:AddMsg(XT("你已经探访过这里了。"));
+					end
+				else
+					me:AddMsg(XT("似乎天时有变，此时此刻，空间裂缝阻力奇大，并不能进入。"));
+				end
+				]]>
+				</OKResult>
+			</li>
+			
+			<li>
+				<Display>充满威严气息的裂缝</Display>
+				<OKResult><![CDATA[	
+				local nY = world:GetNow().Year
+				local nM = world:GetNow().Month
+				local nD = world:GetNow().Day
+				if nM == 10 and nD >= 1 and nD <= 7 then	
+					if world:GetWorldFlag(87) == 0 then
+						me:AddMsg(XT("[NAME]尝试用神念靠近裂缝，裂缝中突然传来一阵可怕的吸力，将[NAME]的意识卷入其中。在经过一个光怪陆离的通道后，[NAME]来到一个陌生的世界。"));me:TriggerStory("Secrets_YiJieKaiQi21");
+					else
+						me:AddMsg(XT("你已经探访过这里了。"));
+					end
+				else
+					me:AddMsg(XT("似乎天时有变，此时此刻，空间裂缝阻力奇大，并不能进入。"));
+				end
+				]]>
+				</OKResult>
+			</li>
+
+			<li>
+				<Display>充满江湖气息的裂缝</Display>
+				<OKResult>me:AddMsg(XT("[NAME]尝试用神念靠近裂缝，裂缝中突然传来一阵可怕的吸力，将[NAME]的意识卷入其中。在经过一个光怪陆离的通道后，[NAME]来到一个陌生的世界。"));me:TriggerStory("Secrets_TaiWu");</OKResult>
+			</li>
+			<li>
+				<Display>离去</Display>
+				<OKResult>me:AddMsg(XT("此处太过凶险，还是不要过分靠近了。"));</OKResult>
+			</li>
+		</Selections>
+	</Story>
+</List></Stories>

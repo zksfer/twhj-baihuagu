@@ -1,0 +1,21 @@
+﻿<ModifierDefs><List>
+
+	<Modifier Name="Modifier_Qin1" Type="Normal">
+		<DisplayName>瑶琴</DisplayName>
+		<Desc></Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<SpecialFlags>
+			<li>FLAG_NOTNEGATIVE</li>
+		</SpecialFlags>
+		<Properties>
+			<li Name="MindStateBaseValue" AddV="50"/>
+			<li Name="BaseEmotionAddV" AddV="50"/>
+			<li Name="InspirationCoefficient" AddP="2.5"/>
+			<li Name="HappyConsumeConstant" AddP="-1"/>
+		</Properties>
+	</Modifier> 
+
+</List></ModifierDefs>

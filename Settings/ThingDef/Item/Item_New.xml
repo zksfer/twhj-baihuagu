@@ -1,0 +1,29 @@
+﻿<ThingDefs><List>
+	<ThingDef Type="Item" Name="Item_QiSiHuiSheng" Parent="DanBase">
+		<ThingName>起死回生</ThingName>
+		<TexPath>res\Sprs\object\object_yuanhunlu01</TexPath>
+		<Desc>融合天地生死之力的玄妙之水，可逆转阴阳让死者复生。</Desc>
+		<Rate>12</Rate>
+		<Beauty>25</Beauty>
+		<ElementKind>Shui</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>Liquid</li>
+			</PhysicalLables>
+			<Elixir>
+				<Modifier>Modifier_QiSiHuiSheng</Modifier>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>3200</WorkToMake>
+				<CostItems>
+					<Item name = "Item_ZaoHuaYuLu" count = "1"/>
+					<Item name = "Item_LifeStream" count = "9"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+		</Element>
+	</ThingDef>
+</List></ThingDefs>

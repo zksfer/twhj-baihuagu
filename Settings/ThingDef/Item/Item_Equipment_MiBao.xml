@@ -1,0 +1,41 @@
+﻿<ThingDefs><List>
+	<ThingDef Type="Item" Name="Item_MiBao_JiuQuShenXia" Parent="MiBaoBase">
+	<ThingName>九曲神匣</ThingName>
+	<TexPath>res/Sprs/object/object_zhenjiu01</TexPath>	
+	<FabaoTexPath>res\Sprs\object_zhengfatianxia\object_PTzhen01</FabaoTexPath>
+	<Desc>传自百花谷的镇派宝物针匣，传说乃是制木神匠以九曲紫竹制成，医用可针灸伐脉救人性命，武用则可闭锁经脉破气伤人。这里虽无九曲紫竹，却可以五行灵药之一的木枯藤辅以梧桐神木为原料制成，神效不减，只是需要天劫的淬炼才能炼成。</Desc>
+	<ElementKind>Mu</ElementKind>
+	<Item Kind="Equipment">
+		<PhysicalLables>
+			<li>Light2</li>
+			<li>Smooth2</li>
+			<li>Sharp</li>
+			<li>Elastic</li>
+			<li>Precise</li>
+			<li>SmallThing</li>
+			<li>GreatThing_Attack</li>
+			<li>GreatThing_Ling</li>
+			<li>GreatThing_Rot</li>
+			<li>GreatThing_Fly</li>
+		</PhysicalLables>
+		<BeMade>
+			<CostItems>
+				<Item name = "Item_MuEssence" count = "9"/>
+				<Item name = "Item_ParasolWood" count = "81"/>
+			</CostItems>
+		</BeMade> 
+		<Fabao>
+			<ActiveCondition>
+				<Condition eventid = "BrokenNeck" des = "携带宝物度过木属性的天劫5次" needcount = "5" lParam = "God2" eParam = "Mu" />
+			</ActiveCondition>
+			<SpecialAbility>
+				<Ability Kind="HitCountAddDamage" nParam1="15" sParam1="TheWholeBody" sParam2="MeridianRupture" Desc="每15次攻击修行者本体，会穿透护盾造成额外伤害。"/>
+				<Ability Kind="Sync_AddEquptData" sParam1="NpcFight_SpellPowerAddP" fParam2="0.3" nParam1="1" Desc="从根本上提高自身法术威力加成30%。"/>
+			</SpecialAbility>
+		</Fabao>
+	</Item>
+	<Element>
+		<Kind>Mu</Kind>
+	</Element>
+	</ThingDef>
+</List></ThingDefs>

@@ -1,0 +1,142 @@
+﻿<Gongs><List>
+	<Gong Name="Gong_BaiHua_Shui">   <!--基础模板 -->
+		<DisplayName>百花谷灵枢内经</DisplayName>
+		<Desc>百花谷以医术闻名天下，御针施灸之技法无比神妙。门人悬壶济世，仁义无双，多为世人所敬仰。</Desc>
+		<SelectDesc>此功法以内力雄厚气脉悠长著称，在炼丹方面也别有心得，然而修炼进境十分缓慢且不善于争斗，功法大成之时可以毕生之精气凝结一道本命真符，有诸多神效。是否要选择修习此功法？</SelectDesc>
+		<FiveBaseNeed>6, 6, 1, 5, 1</FiveBaseNeed>
+		<SkillSetName></SkillSetName>
+		<ElementKind>Shui</ElementKind>
+		<Skill> <!--chumo jiangdao guanding ciqi kaiguang cuiti bihu-->
+			<li>jiangdao</li>
+			<li>bihu</li>
+			<li>cuiti</li>
+		</Skill>
+		<Stages>
+			<Stage Name="Stage1" Level="3">
+				<DisplayName>炼气</DisplayName>
+				<Desc>修行入门之境界，需下苦功宁神静坐，或观图或内视熟悉人体之经络，因此神念越低，越难过这关。</Desc>
+				<Value>10800</Value>
+				<Necks>
+					<Neck Location="0.3" Kind="Chance">
+						<DisplayName>观图</DisplayName>
+						<Desc>观人体之经络图以养神念。[color=#D06508]\n此瓶颈神识越低，越难突破。[/color]</Desc>
+						<CostTime>50</CostTime>
+						<SuccessChange>Perception_1_1_3</SuccessChange>
+						<FailedChangeAdd>0.1</FailedChangeAdd>
+					</Neck>
+		
+					<Neck Location="0.6" Kind="Chance">
+						<DisplayName>行针</DisplayName>
+						<Desc>在观图的基础上进一步感知体内的变化，尝试与针刺穴以破玄关。[color=#D06508]\n此瓶颈神识越低，越难突破。\n突破失败可能会受伤。[/color]</Desc>
+						<CostTime>300</CostTime>
+						<ItemCost>
+							<Item name="Item_SysAcupuncture"/>
+						</ItemCost>
+						<SuccessChange>Perception_1_1_10</SuccessChange>
+						<FailedChangeAdd>0.15</FailedChangeAdd>
+						<Damages>
+							<li PartKind="Meridian" Name="ElixirFieldShock" Rate="0.5"/>
+						</Damages>
+					</Neck>
+
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>气动</DisplayName>
+						<Desc>内视功夫渐深，逐渐炼精化气，修出内力。[color=#D06508]\n此瓶颈气感越低，越难突破。[/color]</Desc>
+						<CostTime>200</CostTime>
+						<SuccessChange>Qi_1_5_25</SuccessChange>
+						<FailedChangeAdd>0.05</FailedChangeAdd>
+						<AddModifier>Gong_Qi</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			<Stage Name="Stage2" Level="6">
+				<DisplayName>虚丹</DisplayName>
+				<Desc>此乃修行第二重境界，虽无难关却极为耗心耗神，只为于丹田结成金丹一粒。</Desc>
+				<Value>108000</Value>
+				<Necks>
+					<Neck Location="0.3" Kind="Explore">
+						<DisplayName>化气</DisplayName>
+						<Desc>于丹田将灵气化为内力。</Desc>
+						<ExploreValue>1.2</ExploreValue>
+					</Neck>
+				
+					<Neck Location="0.6" Kind="Chance">
+						<DisplayName>虚丹</DisplayName>
+						<Desc>内力充盈，以周天之法运逐渐凝实转化为虚丹。</Desc>
+						<CostTime>300</CostTime>
+						<SuccessChange>1</SuccessChange>
+					</Neck>
+					
+					<Neck Location="1" Kind="Gold">
+						<DisplayName>凝丹</DisplayName>
+						<Desc>精气神合一，结成金丹，奠定道基。</Desc>
+						<AddModifier>Gong_Gold</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>	
+			
+			<Stage Name="Stage3" Level="9">
+				<DisplayName>金丹</DisplayName>
+				<Desc>修行的第三重境界，此境界以身为炉鼎，以金丹为材料，炼真我之元婴，以证天道。</Desc>
+				<Value>1080000</Value>
+				<Necks>
+					
+					<Neck Location="0.3" Kind="Thunder">
+						<DisplayName>初劫</DisplayName>
+						<Desc>金丹初成，天降雷劫阻成道。</Desc>
+						<ThunderValue>10000</ThunderValue>
+						<NeckCountdown>4900</NeckCountdown>
+						<AddModifier>Gong_Thunder1</AddModifier>
+					</Neck>
+					
+					<Neck Location="0.6" Kind="Chance">
+						<DisplayName>结胎</DisplayName>
+						<Desc>返照金丹，真我自金丹中出现，仿佛人体初始，从无到有缓慢凝结。[color=#D06508]\n此瓶颈悟性越低，越难突破。[/color]</Desc>
+						<CostTime>200</CostTime>
+						<SuccessChange>Intelligence_1_5_25</SuccessChange>
+					</Neck>
+
+					<Neck Location="1" Kind="Work">
+						<DisplayName>婴儿</DisplayName>
+						<Desc>以身为炉炼金丹，所有神通都不得动用，直到金丹化去元婴出现。</Desc>
+						<AddModifier>Gong_Thunder2</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			
+			<Stage Name="Stage4" Level="12">
+				<DisplayName>逍遥</DisplayName>
+				<Desc>修行的第四重境界，于此境界历经雷劫洗礼以身合道，可以解脱肉身，逍遥于尘世之外。</Desc>
+				<Value>10800000</Value>
+				<Necks>
+					<Neck Location="0.3" Kind="Chance">
+						<DisplayName>逍遥</DisplayName>
+						<Desc>元神出壳，逍遥天地。[color=#D06508]\n突破此瓶颈会大损寿元，需要注意。[/color]</Desc>
+						<CostTime>400</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<ResourceCost>
+							<Resource kind="Age" value="200"/>
+						</ResourceCost>
+					</Neck>
+					
+					<Neck Location="0.6" Kind="FuPractice">
+						<DisplayName>归乡</DisplayName>
+						<Desc>元神回归肉身，以一生之经历凝成一道本命真符，一旦过此关，将直面天劫。[color=#D06508]\n此瓶颈很难突破，且无经验加成。[/color]</Desc>
+						<CostTime>1</CostTime>
+						<SuccessChange>0.1</SuccessChange>
+					</Neck>
+					
+					<Neck Location="1" Kind="God">
+						<DisplayName>飞升</DisplayName>
+						<Desc>天地间反噬到来，度过劫难仙途在望，反之灰飞烟灭。</Desc>
+						<ThunderValue>600000</ThunderValue>
+						<NeckCountdown>3000</NeckCountdown>
+						<AddModifier>Gong_Thunder3</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+		</Stages>
+	</Gong>
+</List></Gongs>

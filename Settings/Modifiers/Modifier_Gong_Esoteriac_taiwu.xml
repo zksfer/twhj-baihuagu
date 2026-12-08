@@ -1,0 +1,216 @@
+<ModifierDefs><List>
+
+	<Modifier Name="GongBaiHua_Esoterica_1" Type="Normal">
+		<DisplayName>GongBaiHua_Esoterica_1</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>1,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoFlySpeedAddP" AddP="0.5"/>
+			<li Name="NpcFight_FabaoTurnSpeedAddP" AddP="0.5"/>
+			<li Name="NpcFight_FabaoCoolDownAddP" AddV="-0.1"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="GongBaiHua_Esoterica_2" Type="Normal">
+		<DisplayName>GongBaiHua_Esoterica_2</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>2,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" BAddP="0.2"/>
+			<li Name="NpcFight_FabaoFlySpeedAddP" AddV="1.5"/>
+			<li Name="NpcFight_FabaoTurnSpeedAddP" AddV="1.5"/>
+			<li Name="NpcFight_FabaoTrailingLengthAddP" AddV="1.5"/>
+			<li Name="NpcFight_FabaoCoolDownAddP" AddV="-0.2"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="GongBaiHua_Esoterica_3" Type="Normal">
+		<DisplayName>GongBaiHua_Esoterica_3</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,2,0,0,0</BaseFive>
+		<Skills>
+			<li Name="Barrier" LevelOver="3"/>
+		</Skills>
+	</Modifier> 
+
+	<Modifier Name="GongBaiHua_LvUpEsoterica_3" Type="Normal">
+		<DisplayName>GongBaiHua_LvUpEsoterica_3</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Skills>
+			<li Name="Barrier" LevelOver="7"/>
+		</Skills>
+	</Modifier> 
+
+	<Modifier Name="GongBaiHua_Esoterica_4" Type="Normal">
+		<DisplayName>GongBaiHua_Esoterica_4</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.5"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="GongBaiHua_Esoterica_5" Type="Normal">
+		<DisplayName>GongBaiHua_Esoterica_5</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NutritionWaterAutoRecover" AddV="1"/>
+			<li Name="MaxAge" AddV="20"/>
+			<li Name="DanMake_YieldAddP" AddV="1"/>
+			<li Name="DanMake_SuccessRateAddV" AddV="0.25"/>
+			<li Name="DanMake_SpeedAddV" AddV="1"/>
+		</Properties>
+		<Skills>
+			<li Name="Medicine" LevelOver="5"/>
+		</Skills>
+	</Modifier> 
+
+	<Modifier Name="GongBaiHua_Esoterica_6" Type="Normal">
+		<DisplayName>GongBaiHua_Esoterica_6</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="1"/>
+			<li Name="LingAbsorbSpeed" AddP="20"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="GongBaiHua_Esoterica_7" Type="Normal">
+		<DisplayName>GongBaiHua_Esoterica_7</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="BaseEmotionAddV" AddV="50"/>
+			<li Name="MindStateBaseValue" AddV="60"/>
+			<li Name="MagicDamageRecoveryPowerAddV" AddV="0.5"/>
+			<li Name="EmotionAmplificationFactor" AddV="-0.5"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="GongBaiHua_Esoterica_8" Type="Normal">
+		<DisplayName>GongBaiHua_Esoterica_8</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,1,0</BaseFive>
+		<Properties>
+			<li Name="NpcLingMaxValue" BAddV="150"/>
+			<li Name="NutritionWaterAutoRecover" AddV="0.5"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="GongBaiHua_LvUpEsoterica_8" Type="Normal">
+		<DisplayName>GongBaiHua_LvUpEsoterica_8</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="PotentialOfBasepracticeAddValue" AddV="1.5"/>
+			<li Name="MaxAccumulativeLingAddV" AddV="1000"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="GongBaiHua_Esoterica_9" Type="Normal">
+		<DisplayName>GongBaiHua_Esoterica_9</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcLingMaxValue" BAddP="0.15"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="GongBaiHua_LvUpEsoterica_9" Type="Normal">
+		<DisplayName>GongBaiHua_LvUpEsoterica_9</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcLingMaxValue" BAddP="0.25"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="GongBaiHua_Esoterica_10" Type="Normal">
+		<DisplayName>GongBaiHua_Esoterica_10</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,2,0,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcLingMaxValue" AddP="10"/>
+			<li Name="NpcFight_SpellCoolDownAddP" AddP="-0.1"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="GongBaiHua_LvUpEsoterica_10" Type="Normal">
+		<DisplayName>GongBaiHua_LvUpEsoterica_10</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcLingMaxValue" AddP="20"/>
+			<li Name="NpcFight_SpellCoolDownAddP" AddP="-0.2"/>
+			<li Name="MaxAge" AddV="600"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="GongBaiHua_Esoterica_11" Type="Normal">
+		<DisplayName>GongBaiHua_Esoterica_11</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>1,1,1,1,1</BaseFive>
+		<Properties>
+			<li Name="MaxAge" AddV="60"/>
+			<li Name="NpcLingMaxValue" AddP="15"/>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="10"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="10"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="10"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.1"/>
+			<li Name="NpcFight_SpellPowerAddP" AddP="10"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="10"/>
+			<li Name="ToleranceTMin" AddV="-15"/>
+			<li Name="ToleranceTMax" AddV="80"/>
+			<li Name="FabaoMake_SuccessRateAddV" AddV="0.15"/>
+			<li Name="DanMake_SuccessRateAddV" AddV="0.15"/>
+			<li Name="WorldMapFlySpeedAddP" AddV="1.5"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="GongBaiHua_Esoterica_12" Type="Normal">
+		<DisplayName>GongBaiHua_Esoterica_10</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="30"/>
+			<li Name="NpcFight_SpellPowerAddP" AddP="30"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="15"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="GongBaiHua_Esoterica_13" Type="Normal">
+		<DisplayName>GongBaiHua_Esoterica_13</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcFight_SpellPowerAddP" AddP="50"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="25"/>
+		</Properties>
+	</Modifier> 
+
+</List></ModifierDefs>

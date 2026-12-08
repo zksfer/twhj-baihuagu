@@ -1,0 +1,20 @@
+﻿<ThingDefs><List>
+	<ThingDef Type="Item" Name="Item_SpecialGongFa" Parent="MaterialBase">
+		<ThingName>异界功法奇匣</ThingName>
+		<MaxStack>1</MaxStack>
+		<TexPath>res\Sprs\object\object_shixiazi01</TexPath>
+		<Desc>一个神奇的匣子，此匣可以从异界之中抓出一丝缥缈的领悟，从而组合成不属于这个世界的奇特修炼之法，可能蕴含浩瀚之密。</Desc>	
+		<Beauty>15</Beauty>	
+		<Rate>12</Rate>
+		<ElementKind>None</ElementKind>
+		<Flammability>
+			<Flammability>0</Flammability>
+		</Flammability>
+		<Item Lable="Other">    
+			<FabaoSuffix>匣</FabaoSuffix>			
+		</Item>
+		<StoryBnts>
+			<li Name="打开" Desc="试着打开这个匣子" Story="Story_Item_SpecialGongFa" Cost="5" Icon="res/Sprs/ui/icon_hand"/>
+		</StoryBnts>
+	</ThingDef>
+</List></ThingDefs>

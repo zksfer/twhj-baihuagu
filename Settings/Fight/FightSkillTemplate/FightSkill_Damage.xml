@@ -1,0 +1,19 @@
+﻿<FightSkills><List>
+	<Skill Name="DamageSkill_GongBaiHua_1"><!--伤害技能基础模板 --> 
+		<DisplayName>十二经大挪移</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Damage</Kind>
+		<Element>None</Element>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>1</SingTime>
+		<CD>30</CD>
+		<LingCost>400</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng4</CastAni>
+		<Value>500</Value>
+		<TargetCamp>Enemy</TargetCamp>
+		<Shape>Single</Shape>
+		<SelectType>AllNpc</SelectType>
+		<HitEffect>42</HitEffect>
+	</Skill>
+</List></FightSkills>

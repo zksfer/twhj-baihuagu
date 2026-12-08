@@ -1,0 +1,29 @@
+﻿<Stories><List>	
+	<Story Name="Story_Item_SpecialBox" Parent="BaseFillingStory">
+		<DisplayName>异界奇匣</DisplayName>
+		<Desc>异界气息形成的奇异匣子，装有什么谁也猜不到。</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>打开</Display>
+				<OKResult>
+				<![CDATA[	
+				story:RemoveBindItem();
+				local nR = me:RandomInt(1, 15);
+				if nR <= 5 then
+					me:AddMsg("[NAME]奇匣闪出暗淡的光芒，并合成了一本粗劣不堪的功法。");world:UnlockRandomGong(1);
+				elseif nR <= 8 then
+					me:AddMsg("[NAME]奇匣闪出平凡的光芒，并合成了一本平平无奇的功法。");world:UnlockRandomGong(2);
+				elseif nR <= 10 then
+					me:AddMsg("[NAME]奇匣闪出耀眼的光芒，并合成了一本颇有玄机的功法。");world:UnlockRandomGong(3);
+				elseif nR <= 12 then
+					me:AddMsg("[NAME]奇匣闪出星辰般耀眼的光芒，并合成了一本玄妙万分的功法。");world:UnlockRandomGong(4);
+				else
+					me:AddMsg("[NAME]奇匣闪出如太阳一般的刺眼光芒，并合成了一本无上大法。");me:UnLockGong("Gong_BaiHua_Shui");
+				end
+				]]>		
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+</List></Stories>

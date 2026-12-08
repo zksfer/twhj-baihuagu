@@ -1,0 +1,18 @@
+﻿<FabaoFormulas><List>
+	<!-- 九曲神匣-->
+	<Fabao Name="MiBaoFormula_JiuQuShenXia">
+		<Normal>0</Normal>
+		<ItemName>Item_MiBao_JiuQuShenXia</ItemName>
+		<Level>20</Level>
+		<SuccessRate>-1</SuccessRate>
+		<Count>1</Count>
+	</Fabao>
+	<!-- 伏羲琴-->
+	<Fabao Name="MiBaoFormula_FuXiQin">
+		<Normal>0</Normal>
+		<ItemName>Item_YaoQin1</ItemName>
+		<Level>20</Level>
+		<SuccessRate>-1</SuccessRate>
+		<Count>1</Count>
+	</Fabao>
+</List></FabaoFormulas>

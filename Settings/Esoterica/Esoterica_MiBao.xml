@@ -1,0 +1,26 @@
+﻿<Esotericas><List>
+	<Esoterica Name="Esoterica_TaiWuMiBao_1">
+		<DisplayName>秘宝：九曲神匣</DisplayName>
+		<Hide>2</Hide>
+		<StarLevel>2</StarLevel>
+		<Difficulty>15</Difficulty>
+		<Desc>传自百花谷的镇派宝物针匣，传说乃是制木神匠以九曲紫竹制成，医用可针灸伐脉救人性命，武用则可闭锁经脉破气伤人。这里虽无九曲紫竹，却可以五行灵药之一的木枯藤辅以梧桐神木为原料制成，神效不减，只是需要天劫的淬炼才能炼成。</Desc>
+		<Element>None</Element>
+		<EffectDesc>[size=10][color=#D06508]习得 秘宝：\n九曲神匣[/color][/size]</EffectDesc>
+		<Fabaos>
+			<li>MiBaoFormula_JiuQuShenXia</li>
+		</Fabaos>
+	</Esoterica> 
+	<Esoterica Name="Esoterica_TaiWuMiBao_2">
+		<DisplayName>秘宝：伏羲琴</DisplayName>
+		<Hide>2</Hide>
+		<StarLevel>2</StarLevel>
+		<Difficulty>15</Difficulty>
+		<Desc>传自百花谷的镇派宝物瑶琴，以大量梧桐木经过长时间精雕细琢制成。虽不是法宝，却依旧可以琴音伤人于千里之外，其威力根据使用者的法术造诣变化。</Desc>
+		<Element>None</Element>
+		<EffectDesc>[size=10][color=#D06508]习得 秘宝：\n伏羲琴[/color][/size]</EffectDesc>
+		<Fabaos>
+			<li>MiBaoFormula_FuXiQin</li>
+		</Fabaos>
+	</Esoterica> 
+</List></Esotericas>

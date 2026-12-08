@@ -1,0 +1,46 @@
+﻿<ThingDefs><List>
+	<ThingDef Type="Item" Name="Item_YaoQin1" Parent="WeaponBase">
+	<ThingName>伏羲琴</ThingName><!--木制瑶琴-->
+	<TexPath>Spr\Object\Weapon\YaoQin.png</TexPath>
+	<MaxStack>1</MaxStack>
+	<Desc>伏羲见凤集于桐，乃象其形削桐制以为琴。——《太古遗音》</Desc>
+	<Beauty>25</Beauty>	
+	<Rate>12</Rate>
+	<ElementKind>Mu</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>琴</FabaoSuffix>
+		<PhysicalLables>
+			<li>Elastic</li>
+			<li>Precise</li>
+			<li>Blunt</li>
+			<li>Heavy2</li>
+			<li>GreatThing_Ling</li>
+		</PhysicalLables>
+		<BeMade>
+			<WorkToMake>6000</WorkToMake>
+			<Quality>0</Quality>
+			<ArtDesc></ArtDesc>
+			<CostItems>
+				<Item name = "Item_ParasolWood" count = "99"/>
+			</CostItems>
+		</BeMade> 	
+		<Equip>
+			<Damage>10</Damage>
+			<AttackSpeed>0.5</AttackSpeed>
+			<AttackRange>20</AttackRange>
+			<AtkDamage>
+				<li Part="Brain" Name="Damage_QinYin" Rate="0.9"/>	
+				<li Part="Brain" Name="Damage_QinYin2" Rate="0.1"/>
+			</AtkDamage>
+			<AttackSkill>Qin_Attack</AttackSkill>
+			<AtkAnis>
+				<li Name="guzheng1" HitPoint="13"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>
+			<ModPath>Spr\Object\Weapon\YaoQin1.fbx</ModPath>
+			<ToolModifier>Modifier_Qin1</ToolModifier>
+		</Equip>
+	</Item>
+	</ThingDef>
+	
+</List></ThingDefs>

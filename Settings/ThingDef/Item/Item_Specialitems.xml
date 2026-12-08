@@ -1,0 +1,48 @@
+﻿<ThingDefs><List>
+	<ThingDef Type="Item" Name="Item_SpecialBox" Parent="MaterialBase">
+		<ThingName>异界奇匣</ThingName>
+		<MaxStack>1</MaxStack>
+		<TexPath>res\Sprs\object\object_shixiazi01</TexPath>
+		<Desc>一个神奇的匣子，装有来自异界的一些物品。</Desc>	
+		<Beauty>15</Beauty>	
+		<Rate>12</Rate>
+		<ElementKind>None</ElementKind>
+		<Flammability>
+			<Flammability>0</Flammability>
+		</Flammability>
+		<Item Lable="Other">    
+			<FabaoSuffix>匣</FabaoSuffix>			
+		</Item>
+		<StoryBnts>
+			<li Name="打开" Desc="试着打开这个匣子" Story="Story_Item_SpecialBox" Cost="5" Icon="res/Sprs/ui/icon_hand"/>
+		</StoryBnts>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_QiSiHuiSheng" Parent="DanBase">
+		<ThingName>起死回生</ThingName>
+		<TexPath>res\Sprs\object\object_yuanhunlu01</TexPath>
+		<Desc>融合天地生死之力的玄妙之物，可逆转阴阳让死者复生。</Desc>
+		<Rate>12</Rate>
+		<Beauty>25</Beauty>
+		<ElementKind>Shui</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>Liquid</li>
+			</PhysicalLables>
+			<Elixir>
+				<Modifier>Modifier_QiSiHuiSheng</Modifier>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>3200</WorkToMake>
+				<CostItems>
+					<Item name = "Item_ZaoHuaYuLu" count = "1"/>
+					<Item name = "Item_LifeStream" count = "9"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+		</Element>
+	</ThingDef>
+</List></ThingDefs>

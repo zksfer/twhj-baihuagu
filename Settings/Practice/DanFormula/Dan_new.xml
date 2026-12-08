@@ -1,0 +1,10 @@
+﻿<DanFormulas><List>
+	<!--起死回生-->
+	<Dan Name="Dan_QiSiHuiSheng">
+		<Normal>0</Normal>
+		<ItemName>Item_QiSiHuiSheng</ItemName>
+		<Level>25</Level>
+		<SuccessRate>-1.2</SuccessRate>
+		<Count>0.1</Count>
+	</Dan>
+</List></DanFormulas>
